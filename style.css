@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Comic Sans MS";
+
+    /* font-family: ; */
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    border: 2px solid black;
+
+}
+
+div{
+    border: 2px solid black;
+}
+/* div,
+span{
+    border: 2px solid black;
+
+} */
+.id {
+    background-color: yellow;
+
+
+}
+span.class {
+    font-style: italic;
+    border: 2px solid black;
+
+}
+
+body>div>div{
+
+    text-align: right;
+    
+ 
+}
+
+
+ /* .class{
+
+    border: 2px solid black;
+
+
+} */
+
+ div.id{
+    width: 100%;
+    text-align: left;
+
+}  
+div.class{
+    border: 2px solid black;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+div.class > span {
+    border: none; 
+}
+
+
+div#id{
+    background-color: yellow;
+    border: 2px solid black;
+}
+div.class{
+    border: 2px solid black;
+    display: flex;
+    flex-direction: column;
+}
+div.class span{
+    width: 100%;
+    text-align: right;
+}
+div.class div.id,
+div.class div#class {
+  width: 50%;
+  border: 2PX solid black;
+
+}
+#H {
+    border: 2px solid black;
+    width: 33.33%; 
+    margin: 0 35%;  
+ 
+    text-align: right;   
+
+
+}
