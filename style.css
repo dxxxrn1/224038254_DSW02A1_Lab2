@@ -1,93 +1,45 @@
-* {
-    margin: 0;
-    padding: 0;
-    font-family: "Comic Sans MS";
-
-    /* font-family: ; */
-}
-
 body {
-    display: flex;
-    flex-direction: column;
-    border: 2px solid black;
-
+  font-family: "Comic Sans MS";
+  border: 2px solid black;
 }
-
-div{
-    border: 2px solid black;
-}
-/* div,
-span{
-    border: 2px solid black;
-
-} */
 .id {
-    background-color: yellow;
-
-
+  background-color: yellow;
+  border: 2px solid black;
+}
+#class {
+  border: 3px solid black;
+  position: absolute;
+  top: 0;
+  left: 25px;
+  width: 78%;
 }
 span.class {
-    font-style: italic;
-    border: 2px solid black;
-
+  position: fixed;
+  top: 60px;
+  font-style: italic;
+}
+div.class {
+  position: relative;
+}
+div.class span {
+  float: right;
 }
 
-body>div>div{
-
-    text-align: right;
-    
- 
-}
-
-
- /* .class{
-
-    border: 2px solid black;
-
-
-} */
-
- div.id{
-    width: 100%;
-    text-align: left;
-
-}  
-div.class{
-    border: 2px solid black;
-    display: flex;
-    flex-wrap: wrap;
-
-}
-div.class > span {
-    border: none; 
-}
-
-
-div#id{
-    background-color: yellow;
-    border: 2px solid black;
-}
-div.class{
-    border: 2px solid black;
-    display: flex;
-    flex-direction: column;
-}
-div.class span{
-    width: 100%;
-    text-align: right;
-}
-div.class div.id,
-div.class div#class {
-  width: 50%;
-  border: 2PX solid black;
-
+div.class div.id {
+  border: 3px solid black;
+  width: fit-content;
+  background-color: yellow;
 }
 #H {
-    border: 2px solid black;
-    width: 33.33%; 
-    margin: 0 33%;  
- 
-    text-align: right;   
-
-
+  border: 2px solid black;
+  text-align: right;
+  position: relative;
+  margin-left: 33.33%;
+  margin-right: 33.33%;
+}
+div div:nth-child(2):not(div.id) {
+  height: 50px;
+  border: 2px solid black;
+  display: flex;
+  flex-direction: row-reverse;
 }
